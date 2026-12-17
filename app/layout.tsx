@@ -12,7 +12,7 @@ export function generateMetadata(): Metadata {
     url: "/opengraph-image",
     width: 1280,
     height: 640,
-    alt: "Xerv — Build the product. Not the infrastructure. Open-source SaaS foundation.",
+    alt: "Xerv | Open-source SaaS foundation.",
   };
   return {
     metadataBase: new URL(site.url),
